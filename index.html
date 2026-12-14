@@ -1,1 +1,63 @@
-
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nordic Motorservice</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:24px;font-weight:bold;border-bottom:1px solid #263449}
+.hero{padding:80px 24px;background:linear-gradient(135deg,#182c49,#0b1220)}
+h1{font-size:48px;line-height:1.1}
+p{color:#b4c2d6}
+a,button{display:inline-block;background:#2563eb;color:white;padding:15px 25px;border:0;border-radius:8px;text-decoration:none}
+section{padding:35px 24px;max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+article{background:#152135;padding:25px;border-radius:12px}
+h3{color:#60a5fa}
+footer{text-align:center;padding:30px;color:#94a3b8}
+input,select{width:100%;padding:14px;margin:8px 0;background:#152135;color:white;border:1px solid #475569;border-radius:6px}
+</style>
+</head>
+<body>
+<p style="text-align:center;font-size:12px">Demonstrationswebbplats – fiktivt företag</p>
+<header>NORDIC <span style="color:#60a5fa">MOTORSERVICE</span></header>
+<div class="hero">
+<p>KVALITET. TRYGGHET. SERVICE.</p>
+<h1>Din bil.<br>Vårt ansvar.</h1>
+<p>Professionell bilservice, reparation och felsökning med kvalitet i fokus.</p>
+<a href="#booking">Boka service</a>
+</div>
+<section>
+<h2>Våra tjänster</h2>
+<div class="grid">
+<article><h3>Bilservice</h3><p>Regelbunden service för en tryggare bil.</p></article>
+<article><h3>Reparation</h3><p>Reparationer med kvalitet i fokus.</p></article>
+<article><h3>Felsökning</h3><p>Modern diagnostik för din bil.</p></article>
+<article><h3>Däckservice</h3><p>Däckbyte och kontroll inför varje säsong.</p></article>
+</div>
+</section>
+<section>
+<h2>Din trygghet på vägen.</h2>
+<p>Vi gör bilägandet enklare genom tydlig kommunikation och professionell service.</p>
+</section>
+<section id="booking">
+<h2>Boka din service</h2>
+<p>Demonstrationsformulär. Inga uppgifter skickas eller sparas.</p>
+<form onsubmit="event.preventDefault();alert('Demonstration klar! Ingen riktig bokning har gjorts.');">
+<input placeholder="Testnamn" required>
+<input placeholder="Testregistreringsnummer" required>
+<select required>
+<option value="">Välj tjänst</option>
+<option>Bilservice</option>
+<option>Reparation</option>
+<option>Felsökning</option>
+<option>Däckservice</option>
+</select>
+<button type="submit">Prova bokning</button>
+</form>
+</section>
+<footer>Nordic Motorservice – Fiktivt företag<br>Design & utveckling av NOVEXARYN<br>BEYOND EXPECTATIONS.</footer>
+</body>
+</html>
