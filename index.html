@@ -3,61 +3,165 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nordic Motorservice</title>
+<title>Nordic Motorservice | Kvalitet bakom varje mil</title>
+<meta name="description" content="Demonstrationswebbplats för modern bilservice, reparation och diagnostik.">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#0b1220;color:white;font-family:Arial,sans-serif;line-height:1.6}
-header{padding:24px;font-weight:bold;border-bottom:1px solid #263449}
-.hero{padding:80px 24px;background:linear-gradient(135deg,#182c49,#0b1220)}
-h1{font-size:48px;line-height:1.1}
+html{scroll-behavior:smooth}
+body{margin:0;background:#080e18;color:#f8fafc;font-family:Arial,sans-serif;line-height:1.6}
+.demo{background:#152238;text-align:center;padding:9px;font-size:12px;color:#cbd5e1}
+header{position:sticky;top:0;z-index:10;background:#080e18f5;padding:18px 5%;border-bottom:1px solid #263449;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.logo{font-size:19px;font-weight:900;letter-spacing:1px}
+.blue{color:#60a5fa}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:#cbd5e1;text-decoration:none;font-size:13px}
+nav a:hover{color:#60a5fa}
+.hero{min-height:580px;display:flex;align-items:center;padding:80px 6%;background:linear-gradient(90deg,rgba(5,10,20,.96),rgba(5,10,20,.52)),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero-content{max-width:760px;animation:appear .8s ease-out}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.tag{color:#60a5fa;font-size:12px;font-weight:bold;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,85px);line-height:1.05;letter-spacing:-2px;margin:22px 0}
+h2{font-size:clamp(30px,5vw,46px);line-height:1.15;margin:15px 0 25px}
 p{color:#b4c2d6}
-a,button{display:inline-block;background:#2563eb;color:white;padding:15px 25px;border:0;border-radius:8px;text-decoration:none}
-section{padding:35px 24px;max-width:1100px;margin:auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-article{background:#152135;padding:25px;border-radius:12px}
-h3{color:#60a5fa}
-footer{text-align:center;padding:30px;color:#94a3b8}
-input,select{width:100%;padding:14px;margin:8px 0;background:#152135;color:white;border:1px solid #475569;border-radius:6px}
+.hero p{font-size:18px;max-width:550px}
+.btn{display:inline-block;padding:16px 26px;background:#2563eb;color:white;border:0;border-radius:7px;text-decoration:none;font-size:15px;font-weight:bold;cursor:pointer;transition:.2s}
+.btn:hover{background:#1d4ed8;transform:translateY(-2px)}
+.outline{background:transparent;border:1px solid #64748b;margin:10px 0}
+section{padding:75px 6%;max-width:1250px;margin:auto;scroll-margin-top:130px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.service{background:linear-gradient(145deg,#172437,#101927);border:1px solid #293a50;padding:28px;border-radius:14px;transition:.25s}
+.service:hover{transform:translateY(-5px);border-color:#60a5fa}
+.number{color:#60a5fa;font-size:13px;font-weight:bold;letter-spacing:2px}
+.service h3{font-size:23px;margin:18px 0 8px}
+.service a{color:#93c5fd;text-decoration:none;font-size:14px}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:35px;align-items:center}
+.about img{width:100%;height:330px;object-fit:cover;border-radius:14px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;background:#101b2c;padding:35px 6%;border-top:1px solid #263449;border-bottom:1px solid #263449}
+.feature{padding:15px;text-align:center}
+.feature strong{display:block;color:#93c5fd;font-size:21px}
+.feature span{color:#b4c2d6;font-size:14px}
+.booking{background:#111c2c;border:1px solid #293a50;padding:30px;border-radius:16px;max-width:720px;margin:auto}
+label{display:block;font-size:14px;font-weight:bold;margin:16px 0 6px}
+input,select,textarea{width:100%;padding:14px;background:#080e18;color:#f8fafc;border:1px solid #475569;border-radius:7px;font:inherit;color-scheme:dark}
+input:focus,select:focus,textarea:focus{outline:2px solid #60a5fa}
+textarea{min-height:100px;resize:vertical}
+.booking button{width:100%;margin-top:22px}
+#result{color:#86efac;font-weight:bold}
+footer{padding:45px 6%;text-align:center;border-top:1px solid #263449;background:#050912}
+footer p{font-size:13px}
+.brand{font-size:22px;letter-spacing:4px;font-weight:900;color:#60a5fa}
+@media(max-width:600px){header{position:relative}.hero{min-height:510px;padding:60px 6%}section{padding:50px 6%}.booking{padding:20px}.about img{height:240px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<p style="text-align:center;font-size:12px">Demonstrationswebbplats – fiktivt företag</p>
-<header>NORDIC <span style="color:#60a5fa">MOTORSERVICE</span></header>
-<div class="hero">
-<p>KVALITET. TRYGGHET. SERVICE.</p>
-<h1>Din bil.<br>Vårt ansvar.</h1>
-<p>Professionell bilservice, reparation och felsökning med kvalitet i fokus.</p>
-<a href="#booking">Boka service</a>
+<div class="demo">PORTFOLIOPROJEKT – FIKTIVT FÖRETAG</div>
+<header>
+<div class="logo">NORDIC <span class="blue">MOTORSERVICE</span></div>
+<nav aria-label="Huvudmeny">
+<a href="#hem">Hem</a>
+<a href="#tjanster">Tjänster</a>
+<a href="#om">Om oss</a>
+<a href="#bokning">Boka</a>
+</nav>
+</header>
+<main>
+<div class="hero" id="hem">
+<div class="hero-content">
+<div class="tag">Professionell bilservice</div>
+<h1>Kvalitet bakom<br><span class="blue">varje mil.</span></h1>
+<p>Modern bilservice. Personligt bemötande. Trygghet hela vägen.</p>
+<a class="btn" href="#bokning">Boka din service</a>
+<a class="btn outline" href="#tjanster">Våra tjänster</a>
 </div>
-<section>
-<h2>Våra tjänster</h2>
+</div>
+<div class="features">
+<div class="feature"><strong>Kvalitet</strong><span>Noggrannhet i varje detalj</span></div>
+<div class="feature"><strong>Trygghet</strong><span>Tydlig kommunikation</span></div>
+<div class="feature"><strong>Expertis</strong><span>Modern fordonsteknik</span></div>
+</div>
+<section id="tjanster">
+<div class="tag">Våra tjänster</div>
+<h2>Expertis för din bil.</h2>
+<p>Allt din bil behöver, samlat på ett ställe.</p>
 <div class="grid">
-<article><h3>Bilservice</h3><p>Regelbunden service för en tryggare bil.</p></article>
-<article><h3>Reparation</h3><p>Reparationer med kvalitet i fokus.</p></article>
-<article><h3>Felsökning</h3><p>Modern diagnostik för din bil.</p></article>
-<article><h3>Däckservice</h3><p>Däckbyte och kontroll inför varje säsong.</p></article>
+<article class="service">
+<div class="number">01 / SERVICE</div>
+<h3>Bilservice</h3>
+<p>Regelbundet underhåll för en tryggare och mer pålitlig bil.</p>
+<a href="#bokning">Boka service &rarr;</a>
+</article>
+<article class="service">
+<div class="number">02 / REPARATION</div>
+<h3>Bilreparation</h3>
+<p>Reparationer med noggrannhet och kvalitet i fokus.</p>
+<a href="#bokning">Boka reparation &rarr;</a>
+</article>
+<article class="service">
+<div class="number">03 / DIAGNOSTIK</div>
+<h3>Felsökning</h3>
+<p>Modern diagnostik för att identifiera problem med din bil.</p>
+<a href="#bokning">Boka felsökning &rarr;</a>
+</article>
+<article class="service">
+<div class="number">04 / DÄCK</div>
+<h3>Däckservice</h3>
+<p>Däckbyte och kontroll inför varje ny säsong.</p>
+<a href="#bokning">Boka däckservice &rarr;</a>
+</article>
 </div>
 </section>
-<section>
-<h2>Din trygghet på vägen.</h2>
-<p>Vi gör bilägandet enklare genom tydlig kommunikation och professionell service.</p>
+<section id="om" class="about">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80" alt="Sportbil fotograferad utomhus" loading="lazy">
+<div>
+<div class="tag">Om Nordic Motorservice</div>
+<h2>Din bil förtjänar det bästa.</h2>
+<p>Vår vision är att göra bilägandet enklare genom professionell service, tydlig kommunikation och ett personligt bemötande.</p>
+<p>Från regelbundet underhåll till avancerad felsökning – kvalitet står alltid i centrum.</p>
+<a class="btn" href="#bokning">Upptäck våra tjänster</a>
+</div>
 </section>
-<section id="booking">
-<h2>Boka din service</h2>
-<p>Demonstrationsformulär. Inga uppgifter skickas eller sparas.</p>
-<form onsubmit="event.preventDefault();alert('Demonstration klar! Ingen riktig bokning har gjorts.');">
-<input placeholder="Testnamn" required>
-<input placeholder="Testregistreringsnummer" required>
-<select required>
-<option value="">Välj tjänst</option>
+<section id="bokning">
+<div class="booking">
+<div class="tag">Digital bokning</div>
+<h2>Boka din service.</h2>
+<p>Detta är ett demonstrationsformulär. Använd endast påhittade uppgifter. Ingenting skickas eller sparas.</p>
+<form id="bookingForm">
+<label for="name">Namn</label>
+<input id="name" placeholder="Testperson" required>
+<label for="car">Registreringsnummer</label>
+<input id="car" placeholder="ABC123" required>
+<label for="service">Välj tjänst</label>
+<select id="service" required>
+<option value="">Välj en tjänst</option>
 <option>Bilservice</option>
-<option>Reparation</option>
+<option>Bilreparation</option>
 <option>Felsökning</option>
 <option>Däckservice</option>
 </select>
-<button type="submit">Prova bokning</button>
+<label for="date">Önskat datum</label>
+<input id="date" type="date" required>
+<label for="message">Övrig information</label>
+<textarea id="message" placeholder="Beskriv vad du behöver hjälp med"></textarea>
+<button class="btn" type="submit">Prova servicebokning</button>
+<p id="result" role="status"></p>
 </form>
+</div>
 </section>
-<footer>Nordic Motorservice – Fiktivt företag<br>Design & utveckling av NOVEXARYN<br>BEYOND EXPECTATIONS.</footer>
+</main>
+<footer>
+<strong>NORDIC MOTORSERVICE</strong>
+<p>Fiktivt företag – demonstrationswebbplats.</p>
+<p>Design & utveckling av</p>
+<div class="brand">NOVEXARYN</div>
+<p>BEYOND EXPECTATIONS.</p>
+</footer>
+<script>
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+e.preventDefault();
+document.getElementById('result').textContent='Demonstrationen lyckades! Ingen riktig bokning har gjorts.';
+this.reset();
+});
+</script>
 </body>
 </html>
